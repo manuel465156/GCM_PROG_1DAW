@@ -11,12 +11,7 @@ import java.util.Arrays;
 public class E10 {
     public static void main(String[] args) {
         int valor=5;
-        int v[]=new int [5];
-        v[0]=1;
-        v[1]=6;
-        v[2]=8;
-        v[3]=4;
-        v[4]=9;
+        int v[]={1, 6, 8, 4, 9};
         int t[]=eliminarMayores(v, valor);
         System.out.println(Arrays.toString(t));
     }
