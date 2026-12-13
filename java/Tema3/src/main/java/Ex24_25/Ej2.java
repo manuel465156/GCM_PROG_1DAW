@@ -30,20 +30,48 @@ public class Ej2 {
         
     }
     public static int[][] multiplicarMatrices(int[][] a, int[][] b){
-        
-        return null;
-        
+        System.out.println("===Matriz multiplicada===");
+    // Tendrá las mismas filas que A
+    // y las mismas columnas que B.
+    int res[][] = new int[a.length][b[0].length];
+
+    // Recorremos todas las filas de la matriz A.
+    for (int i = 0; i < a.length; i++) {
+
+        // Recorremos todas las columnas de la matriz B.
+        for (int j = 0; j < b[0].length; j++) {
+
+            // Recorremos la fila i de A y la columna j de B
+            // para calcular el valor de res[i][j].
+            for (int k = 0; k < a[0].length; k++) {
+
+                // Multiplicamos cada elemento de la fila i de A
+                // por el elemento correspondiente de la columna j de B
+                // y lo acumulamos en la posición [i][j].
+                res[i][j] += a[i][k] * b[k][j];
+            }
+        }
     }
+
+    return res;
+}
     public static void main(String[] args) {
         int t[][]={
-          {1, 2, 3},
-          {4, 5, 6},
-          //{7, 8, 9},
+          {2, 0, 1},
+          {3, 0, 0},
+          {5, 1, 1},
+        };
+        int t2[][]={
+          {1, 0, 1},
+          {1, 2, 1},
+          {1, 1, 0},
         };
         imprimirMatriz(t);
         imprimirMatriz(transponerMatriz(t));
+        imprimirMatriz(multiplicarMatrices(t, t2));
     }
 }
 //He tenido mal
 // Soy gil y en transponer se me ha olvidado intercambiar i - t
 //y solo lo estaba copiando
+//multiplicar matriz entero

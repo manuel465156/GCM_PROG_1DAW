@@ -28,6 +28,8 @@ public class E18 {
             sumaReferencia += matriz[0][j];
         }
         boolean esMagica = true;
+        
+        
         // Comprobar filas
         for (int i = 1; i < matriz.length; i++) {
             int sumaFila = 0;
@@ -38,6 +40,8 @@ public class E18 {
                 esMagica = false;
             }
         }
+        
+        
         // Comprobar columnas
         for (int j = 0; j < matriz[0].length; j++) {
             int sumaColumna = 0;
