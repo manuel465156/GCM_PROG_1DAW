@@ -1,4 +1,4 @@
-package com.mycompany.tema3;
+package Boletin;
 import java.util.Arrays;
 /*
  * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
